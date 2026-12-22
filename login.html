@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iMath - Entrar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cadastrar_usuarios.css">
+</head>
+<body>
+    <header>
+        <nav id="menu">
+            <ul>
+                <li><a href="menuapple.html">Início</a></li>
+                <li><a href="catalogo.html">Produtos</a></li>
+                <li class="logo-item">
+                    <a href="menuapple.html">i<span>Math</span></a>
+                </li>
+                <li><a href="comparativo.html">Comparativo</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+        <h1>Entrar na iMath</h1>
+
+        <form method="post" action="login.php">
+            <div class="campo">
+                <label for="email">E-mail</label>
+                <input type="email" name="email" id="email" placeholder="seuemail@exemplo.com" required autocomplete="email">
+            </div>
+
+            <div class="campo">
+                <label for="senha">Senha</label>
+                <input type="password" name="senha" id="senha" placeholder="Digite sua senha" required autocomplete="current-password">
+            </div>
+
+            <button type="submit">Entrar</button>
+        </form>
+
+        <p>Ainda não tem conta? <a href="cadastrar_usuario.html">Criar conta</a></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 iMath. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

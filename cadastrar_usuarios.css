@@ -1,0 +1,189 @@
+#menu {
+    background-color: #ffffff;
+    padding: 15px 30px;
+    border-bottom: 1px solid #d2d2d7;
+    font-family: 'Poppins', sans-serif;
+}
+
+#menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+#menu a {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #1d1d1f;
+    text-decoration: none;
+}
+
+#menu a:hover {
+    color: #0066cc;
+}
+
+#menu .logo-item a {
+    color: #1d1d1f;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-item span {
+    color: #0066cc;
+}
+
+/* Formulário */
+.auth-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #d2d2d7;
+}
+
+.auth-container h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #1d1d1f;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.campo label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1d1d1f;
+    margin-bottom: 6px;
+}
+
+.campo input {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d2d2d7;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #1d1d1f;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #0066cc;
+}
+
+.auth-container button[type="submit"] {
+    display: block;
+    width: 100%;
+    background-color: #0066cc;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 900px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 6px;
+    cursor: pointer;
+}
+
+.auth-container button[type="submit"]:hover {
+    background-color: #0077ed;
+}
+
+.auth-container p {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #515154;
+    text-align: center;
+    margin-top: 18px;
+}
+
+.auth-container a {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    padding: 30px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+footer p {
+    font-family: 'inter', sans-serif;
+    font-size: 12px;
+    color: #86868b;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    #menu ul {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 5px;
+        list-style: none;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    #menu a {
+        font-size: 11px;
+        color: #1d1d1f;
+        text-decoration: none;
+    }
+
+    #menu .logo-item a {
+        font-size: 15px;
+        color: #1d1d1f;
+    }
+
+    .auth-container {
+        width: 90%;
+        padding: 20px 15px;
+        margin: 20px auto;
+    }
+
+    .auth-container h1 {
+        font-size: 22px;
+        margin-bottom: 18px;
+    }
+
+    .campo {
+        margin-bottom: 14px;
+    }
+
+    .campo input {
+        padding: 10px 12px;
+    }
+
+    .auth-container button[type="submit"] {
+        padding: 12px;
+    }
+}

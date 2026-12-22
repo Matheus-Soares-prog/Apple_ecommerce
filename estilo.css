@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.contato-container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 440px;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e5ea;
+}
+
+.contato-container h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #1d1d1f;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.contato-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contato-container label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #3a3a3c;
+  margin-bottom: 6px;
+}
+
+.contato-container input {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #d2d2d7;
+  border-radius: 10px;
+  background-color: #fbfbfd;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contato-container input:focus {
+  outline: none;
+  border-color: #0071e3;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.15);
+}
+
+.contato-container button {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #0071e3;
+  border: none;
+  border-radius: 10px;
+  padding: 13px;
+  margin-top: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.contato-container button:hover {
+  background-color: #005bb5;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+    align-items: flex-start;
+  }
+
+  .contato-container {
+    width: 100%;
+    max-width: 100%;
+    padding: 22px 18px;
+    margin-top: 20px;
+    border-radius: 12px;
+  }
+
+  .contato-container h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+    color: #1d1d1f;
+  }
+
+  .contato-container label {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+
+  .contato-container input {
+    font-size: 15px;
+    padding: 10px 12px;
+    margin-bottom: 14px;
+    border-radius: 8px;
+  }
+
+  .contato-container button {
+    font-size: 15px;
+    padding: 12px;
+    border-radius: 8px;
+  }
+}

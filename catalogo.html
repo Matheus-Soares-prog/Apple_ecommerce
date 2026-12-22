@@ -1,65 +1,114 @@
 <!DOCTYPE html>
 <html lang="pt-br">
     <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Catálogo de produtos</title>
-<link rel="stylesheet" href="catalogoapple.css">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+        <title>Catálogo de produtos</title>
+        <link rel="stylesheet" href="catalogoapple.css">
     </head>
     <body>
-<header>
-    <nav id="menu">
-<ul>
-<li><a href="menuapple.html">Início</a></li>
-<li><a href="catalogo.html">Produtos</a></li>
-            <li class="logo-item">
-                <a href="menuapple.html">i<span>Math</span></a>
-            </li>
-<li><a href="comparativo.html">Comparativo</a></li>
-<li><a href="contato.html">Contato</a></li>
-</ul>
-    </nav>
-</header>
-<section>
-<h1>Nossos produtos</h1>
-<p id="texto">Conheça os principais modelos de iphone disponíveis na iMath.</p>
-<ul>
-<li>
-<img src="iphone-15.jfif" alt="iphone 15" width="220">
-<h2>iphone 15</h2>
-<p>A partir de R$ 4.999</p>
-<a href="contato.html">Comprar</a>
-</li>
-<li>
-<img src="Iphone 16.jfif" alt="Iphone 16" width="220">
-<h2>iphone 16</h2>
-<p>A partir de R$ 5.999</p>
-<a href="contato.html">Comprar</a>
-</li>
+        <header>
+            <nav id="menu">
+                <ul>
+                    <li><a href="menuapple.html">Início</a></li>
+                    <li><a href="catalogo.html">Produtos</a></li>
+                    <li class="logo-item">
+                        <a href="menuapple.html">i<span>Math</span></a>
+                    </li>
+                    <li><a href="comparativo.html">Comparativo</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </header>
 
-<li>
-<img src="Iphone 17.jfif" alt="Iphone 17" width="220">
-<h2>iphone 17</h2>
-<p>A partir de R$ 7.299</p>
-<a href="contato.html">Comprar</a>
-</li>
-<li>
-<img src="iphone 18.jfif" alt="Iphone 18" width="220">
-<h2>iphone 18</h2>
-<p> A partir de R$ 11.999</p>
-<a href="contato.html">Comprar</a>
-</li>
-</ul>
-</section>
-<section>
-<h2>Lançamento oficial</h2>
-<p id="textovideo">Assista ao vídeo de apresentação e conheça todos os detalhes do novo iphone 18.</p>
-<video width="560" height="315" controls autoplay>
-<source src="videoapplerose.mp4" type="video/mp4">
-</video>
-</section>
-<footer>
-<p>&copy; 2026 iMath. Todos os direitos reservados.</p>
-</footer>
+        <section>
+            <h1>Nossos produtos</h1>
+            <p id="texto">
+                Conheça os principais modelos de iphone disponíveis na iMath.
+                <a class="link-carrinho" href="total_carrinho.php">Ver carrinho</a>
+            </p>
+
+            <ul>
+                <li>
+                    <img src="iphone-15.jfif" alt="iphone 15" width="220">
+                    <h2>iphone 15</h2>
+                    <p>A partir de R$ 4.999</p>
+                    <a href="contato.html">Comprar</a>
+
+                    <form class="form-carrinho" action="adicionar_carrinho.php" method="POST">
+                        <input type="hidden" name="modelo" value="iPhone 15">
+                        <div class="campo-qtd">
+                            <label for="qtd_15">Qtd:</label>
+                            <input type="number" id="qtd_15" name="quantidade" value="1" min="1" required>
+                        </div>
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+                </li>
+
+                <li>
+                    <img src="Iphone 16.jfif" alt="Iphone 16" width="220">
+                    <h2>iphone 16</h2>
+                    <p>A partir de R$ 5.999</p>
+                    <a href="contato.html">Comprar</a>
+
+                    <form class="form-carrinho" action="adicionar_carrinho.php" method="POST">
+                        <input type="hidden" name="modelo" value="iPhone 16">
+                        <div class="campo-qtd">
+                            <label for="qtd_16">Qtd:</label>
+                            <input type="number" id="qtd_16" name="quantidade" value="1" min="1" required>
+                        </div>
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+                </li>
+
+                <li>
+                    <img src="Iphone 17.jfif" alt="Iphone 17" width="220">
+                    <h2>iphone 17</h2>
+                    <p>A partir de R$ 7.299</p>
+                    <a href="contato.html">Comprar</a>
+
+                    <form class="form-carrinho" action="adicionar_carrinho.php" method="POST">
+                        <input type="hidden" name="modelo" value="iPhone 17">
+                        <div class="campo-qtd">
+                            <label for="qtd_17">Qtd:</label>
+                            <input type="number" id="qtd_17" name="quantidade" value="1" min="1" required>
+                        </div>
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+                </li>
+
+                <li>
+                    <img class="iphone18" src="iphone 18.jfif" alt="Iphone 18" width="220">
+                    <h2>iphone 18</h2>
+                    <p>A partir de R$ 11.999</p>
+                    <a href="contato.html">Comprar</a>
+
+                    <form class="form-carrinho" action="adicionar_carrinho.php" method="POST">
+                        <input type="hidden" name="modelo" value="iPhone 18">
+                        <div class="campo-qtd">
+                            <label for="qtd_18">Qtd:</label>
+                            <input type="number" id="qtd_18" name="quantidade" value="1" min="1" required>
+                        </div>
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Lançamento oficial</h2>
+            <p id="textovideo">Assista ao vídeo de apresentação e conheça todos os detalhes do novo iphone 18.</p>
+            <video width="560" height="315" controls autoplay>
+                <source src="videoapplecel.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 iMath. Todos os direitos reservados.</p>
+        </footer>
+        <script src="catalogo.js"></script>
     </body>
 </html>
