@@ -6,7 +6,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-        <title>Fale conosco - iMath</title>
+        <title>Fale conosco</title>
         <link rel="stylesheet" href="contatoapple.css">
     </head>
     <body>
@@ -25,10 +25,10 @@
         </header>
 
         <section>
-            <h1>Atendimento e Pré-Venda iMath</h1>
-            <p>Preencha os campos abaixo para entrar em contato conosco ou simular o seu pedido.</p>
+            <h1>Fale Conosco</h1>
+            <p>Tem dúvidas sobre aparelhos, garantia ou suporte? Envie sua mensagem para a equipe iMath.</p>
 
-            <form action="#" method="POST">
+            <form id="form-contato" action="processar_contato.php" method="POST">
                 <div>
                     <label for="nome">Nome Completo:</label><br>
                     <input type="text" id="nome" name="nome" required>
@@ -43,35 +43,29 @@
 
                 <div>
                     <label for="telefone">Telefone / WhatsApp:</label><br>
-                    <input type="tel" id="telefone" name="telefone">
+                    <input type="tel" id="telefone" name="telefone" placeholder="(51) 99999-9999">
                 </div>
                 <br>
 
                 <div>
-                    <label for="data">Data Desejada de Atendimento:</label><br>
-                    <input type="date" id="data" name="data">
-                </div>
-                <br>
-
-                <div>
-                    <label for="modelo">Modelo de iPhone:</label><br>
-                    <select id="modelo" name="modelo">
-                        <option disabled selected>Selecione um modelo</option>
-                        <option value="iphone15">iPhone 15</option>
-                        <option value="iphone16">iPhone 16</option>
-                        <option value="iphone17">iPhone 17</option>
-                        <option value="iphone18">iPhone 18</option>
+                    <label for="assunto">Assunto:</label><br>
+                    <select id="assunto" name="assunto" required>
+                        <option value="" disabled selected>Selecione um assunto</option>
+                        <option value="duvida">Dúvida sobre produtos</option>
+                        <option value="suporte">Suporte técnico</option>
+                        <option value="garantia">Garantia ou troca</option>
+                        <option value="outros">Outros</option>
                     </select>
                 </div>
                 <br>
 
                 <div>
-                    <label for="mensagem">Mensagem ou Observações:</label><br>
-                    <textarea id="mensagem" name="mensagem" rows="4" cols="40"></textarea>
+                    <label for="mensagem">Mensagem:</label><br>
+                    <textarea id="mensagem" name="mensagem" rows="4" cols="40" required></textarea>
                 </div>
                 <br>
 
-                <button type="submit">Enviar Solicitação</button>
+                <button type="submit">Enviar Mensagem</button>
             </form>
         </section>
 
